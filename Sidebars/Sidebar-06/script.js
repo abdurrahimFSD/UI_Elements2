@@ -15,3 +15,17 @@ const toggleLock = () => {
         sidebarLockBtn.classList.replace("bx-lock-open-alt", "bx-lock-alt");
     }
 }
+
+// Function to hide the sidebar when the mouse leaves
+const hideSidebar = () => {
+    if (sidebar.classList.contains("hoverable")) {
+        sidebar.classList.add("close");
+    }
+};
+
+// Function to show the sidebar when the mouse enter
+const showSidebar = () => {
+    if (sidebar.classList.contains("hoverable")) {
+        sidebar.classList.remove("close");
+    }
+};
