@@ -53,7 +53,7 @@ body {
 .logo_name {
     font-size: 22px;
     color: #333;
-    font-weight: 500px;
+    font-weight: 500;
     transition: all 0.3s ease;
 }
 
@@ -96,6 +96,15 @@ body {
     position: relative;
     height: 50px;
     width: 55px;
+}
+
+.menu_title .title {
+    margin-left: 15px;
+    transition: all 0.3s ease;
+}
+
+.sidebar.close .title {
+    opacity: 0;
 }
 
 .menu_title .line {
