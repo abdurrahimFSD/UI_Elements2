@@ -220,3 +220,15 @@ body.dark {
 .sidebar.close .submenu {
     display: none;
 }
+
+.show_submenu ~ .submenu {
+    display: block;
+}
+
+.show_submenu .arrow-left {
+    transform: rotate(90deg);
+}
+
+.submenu .sublink {
+    padding: 15px 15px 15px 52px;
+}
