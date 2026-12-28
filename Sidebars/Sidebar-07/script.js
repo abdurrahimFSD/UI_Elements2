@@ -6,8 +6,7 @@ const sidebarOpen = document.querySelector("#sidebarOpen");
 const sidebarClose = document.querySelector(".collapse_sidebar");
 const sidebarExpand = document.querySelector(".expand_sidebar");
 
-sidebarOpen.addEventListener("click", () => 
-sidebar.classList.toggle("close"));
+sidebarOpen.addEventListener("click", () => sidebar.classList.toggle("close"));
 
 sidebarClose.addEventListener("click", () => {
     sidebar.classList.add("close", "hoverable");
@@ -32,7 +31,6 @@ sidebar.addEventListener("mouseleave", () => {
 darkLight.addEventListener("click", () => {
     body.classList.toggle("dark");
     if (body.classList.contains("dark")) {
-        document.setI
         darkLight.classList.replace("bx-sun", "bx-moon");
     } else {
         darkLight.classList.replace("bx-moon", "bx-sun");
